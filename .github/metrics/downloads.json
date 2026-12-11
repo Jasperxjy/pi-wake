@@ -1,6 +1,6 @@
 {
  "package": "pi-wake",
- "generatedAt": "2026-12-04T13:47:51.522Z",
+ "generatedAt": "2026-12-11T19:49:59.893Z",
  "days": [
   {
    "downloads": 234,
@@ -199,7 +199,7 @@
    "day": "2026-10-13"
   },
   {
-   "downloads": 0,
+   "downloads": 4,
    "day": "2026-10-14"
   },
   {
@@ -219,11 +219,11 @@
    "day": "2026-10-18"
   },
   {
-   "downloads": 0,
+   "downloads": 3,
    "day": "2026-10-19"
   },
   {
-   "downloads": 0,
+   "downloads": 7,
    "day": "2026-10-20"
   },
   {
@@ -403,8 +403,36 @@
    "day": "2026-12-03"
   },
   {
-   "downloads": 0,
+   "downloads": 5,
    "day": "2026-12-04"
+  },
+  {
+   "downloads": 6,
+   "day": "2026-12-05"
+  },
+  {
+   "downloads": 6,
+   "day": "2026-12-06"
+  },
+  {
+   "downloads": 2,
+   "day": "2026-12-07"
+  },
+  {
+   "downloads": 2,
+   "day": "2026-12-08"
+  },
+  {
+   "downloads": 8,
+   "day": "2026-12-09"
+  },
+  {
+   "downloads": 9,
+   "day": "2026-12-10"
+  },
+  {
+   "downloads": 0,
+   "day": "2026-12-11"
   }
  ]
 }
